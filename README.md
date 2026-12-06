@@ -20,7 +20,7 @@ I am an Information Technology student passionate about technology, software dev
 ---
 
 ## 💻 Skillsets
-- Programming Languages: HTML, CSS, JavaScript, PHP, SQL  
+- Programming Languages: HTML, CSS, JavaScript, Python, SQL  
 - Tools & Technologies: Git, GitHub, VS Code, JSON  
 - Web Development: Frontend & Backend basics  
 - Others: Problem-solving, UI layouting
